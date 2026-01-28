@@ -1,0 +1,6 @@
+
+{
+  "name": "LedgerLens",
+  "description": "Upload a bank statement (PDF or image) to automatically extract transactions into a clean, copyable CSV format using AI.",
+  "requestFramePermissions": []
+}
