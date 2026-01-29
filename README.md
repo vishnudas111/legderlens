@@ -84,5 +84,3 @@ To run LedgerLens locally, you will need to have Node.js and a package manager (
 -   For production use, it is highly recommended to implement a backend service to manage API keys securely, rather than exposing them on the client side.
 
 ---
-
-*This README was generated with the assistance of an AI tool.*
