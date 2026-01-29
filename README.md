@@ -77,10 +77,5 @@ To run LedgerLens locally, you will need to have Node.js and a package manager (
 4.  The application will process the files and display the extracted transactions and a summary.
 5.  You can **copy the transaction data** to your clipboard in CSV format using the "Copy CSV" button.
 
-## Disclaimer
-
--   LedgerLens is a tool for personal and informational purposes.
--   The accuracy of the extracted data depends on the quality of the uploaded documents and the performance of the AI model. Always verify the extracted information.
--   For production use, it is highly recommended to implement a backend service to manage API keys securely, rather than exposing them on the client side.
 
 ---
